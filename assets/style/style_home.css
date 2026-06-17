@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+.saison-button {
+    position: fixed;
+    bottom: 15%;
+    right: 2%;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgba(221, 221, 221, 0.75);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.saison-button:hover {
+    transform: scale(1.1);
+}
+
+.saison-icon {
+    width: 50px;
+    height: 50px;
+}
+
+#btMute {
+    position: fixed;
+    top: 5px;
+    left: 5px;
+}
+
+* {
+    font-family: "Jersey 25", sans-serif;
+    font-size: 1em;
+    user-select: none;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    text-align: center;
+    background-image: url("../images/Sol.png");
+    color: black;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+#main_menu {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin: 0 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img {
+    max-width: 250px;
+    max-height: 250px;
+    image-rendering: crisp-edges !important;
+    image-rendering: pixelated;
+}
+
+#stock-section {
+    position: fixed;
+    top: 20%;
+}
+
+section img.little {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin: 5px;
+}
+
+#actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#actions>div {
+    background-color: rgba(221, 221, 221, 0.75);
+    margin: 15px 0;
+    padding: 2% 2%;
+    border-radius: 20px;
+    width: 40%;
+}
+
+div#visite {
+    width: fit-content;
+    padding: 4%;
+}
+
+#visite>h1 {
+    margin-bottom: 2%;
+}
+
+#actions p {
+    margin-top: 0;
+}
+
+div#sales,
+div#btRentrer {
+    position: fixed;
+    width: fit-content;
+    top: 84%;
+    right: 2%;
+    padding: 1%;
+}
+
+#sales:hover,
+#btRentrer {
+    transform: scale(1.1);
+}
+
+#sales>p,
+#btRentrer>p {
+    margin: 0;
+}
+
+#iconsFarm {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+}
+
+#silo {
+    justify-self: end;
+}
+
+#containStock {
+    display: flex;
+    justify-content: center;
+    justify-self: end;
+    width: 107px;
+}
+
+#stockCapacity {
+    margin: 0;
+    background-color: lightgray;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 50px repeat(2, 1fr);
+}
+
+.animals {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    row-gap: 15px;
+    margin: 2% 10%;
+    padding: 2%;
+    background-image: url("../images/sol_grange.png");
+    justify-items: center;
+}
+
+.enclo, #addenclo {
+    max-width: 180px;
+}
+
+#a1.animal {
+    position: relative;
+    top: -140px;
+    left: 50px;
+}
+
+#a2.animal {
+    position: relative;
+    top: -90px;
+    left: -30px;
+}
+
+#a3.animal {
+    position: relative;
+    top: -65px;
+    left: -15px;
+}
+
+#prodSpace>div {
+    height: 175px;
+    width: 180px;
+}
+
+.field,
+#add {
+    margin-top: 90px;
+    width: 180px;
+}
+
+img.seed {
+    position: relative;
+    top: -92%;
+    width: 150px;
+    height: 150px;
+    pointer-events: none;
+}
+
+#field .ArroAuto {
+    position: relative;
+    left: -15%;
+    pointer-events: none;
+}
+
+.arrow {
+    grid-row: span 4;
+    align-self: center;
+    justify-self: center;
+    background-color: rgba(221, 221, 221, 0.75);
+    border-radius: 20px;
+    padding: 4%;
+    width: fit-content;
+    text-align: center;
+}
+
+#rankfieldspan {
+    grid-column: span 6;
+    align-self: end;
+    justify-self: center;
+    width: fit-content;
+    padding: 4px;
+    background-color: rgba(221, 221, 221, 0.75);
+    border-radius: 20px;
+}
+
+#prodSpace .arrow:last-child {
+    grid-column: 6;
+    grid-row: 2 / 4;
+    align-self: center;
+}
+
+.fieldSpace {
+    cursor: pointer;
+}
+
+.item {
+    max-width: 30px;
+    max-height: 30px;
+    margin: 2px;
+}
+
+#interface.open {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.confirm {
+    color: green;
+}
+
+.warning {
+    color: red;
+}
+
+.notif {
+    position: fixed;
+    z-index: 100;
+    animation: fadeOut 2s forwards;
+    background-color: rgba(221, 221, 221, 0.75);
+    border-radius: 20px;
+    padding: 0 1%;
+}
+
+.notifEco {
+    margin-top: 40px;
+}
+
+img.xsmall,
+#stock-section img.xsmall {
+    width: 11px;
+    height: 11px;
+}
+
+#tutoriel {
+    position: fixed;
+    bottom: 5%;
+    left: 1%;
+    border-radius: 30%;
+    background-color: rgba(221,221,221,0.75);
+    border: none;
+}
+
+#tutoriel:hover {
+    transform: scale(1.1);
+}
+
+/* Animation pour disparition progressive */
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    80% {
+        opacity: 1;
+        transform: translateY(-25px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+/* Css pour la popup d'upgrade field */
+.upgradePopupWithSeed {
+    /* Si une graine est sur le champs */
+    position: relative;
+    margin-top: -335px;
+    z-index: 100;
+}
+
+.upgradePopup {
+    /* Si aucune graine est sur le champs */
+    position: relative;
+    margin-top: -182px;
+    z-index: 100;
+}
+
+div[id^=notifUpgradeField] {
+    z-index: 101;
+}
+
+/* Fin css Upgrade field*/
+
+/* Css bouton quête*/
+#quest-button {
+    position: fixed;
+    bottom: 23.5%;
+    right: 2%;
+    width: 70px;
+    height: 70px;
+    padding: 1%;
+    background-color: rgba(221, 221, 221, 0.75);
+    border: none;
+    border-radius: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+#quest-button:hover {
+    transform: scale(1.1);
+}
+
+#img-quete {
+    width: 50px;
+    height: 50px;
+}
+
+/* Fin css quete */
+
+/* Css des Alertes */
+#eventAlert {
+    position: fixed;
+    transition: transform 0.4s ease-out;
+    z-index: 1000;
+    transform: translate(100%, 0%);
+    right: 15px;
+    top: 10px;
+}
+
+#eventAlert.show {
+    transform: translate(0, 0%);
+}
+
+#eventAlert.hide {
+    transform: translate(100%, 0%);
+}
+
+/* Fin css des Alertes */

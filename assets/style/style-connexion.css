@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+*{
+    font-family: "Jersey 25", sans-serif;
+}
+
+html, body {
+    height: 100%;
+    font-size: 22px;
+}
+
+html {
+    background-image: url(../images/Sol.png);
+    background-repeat: repeat;
+}
+
+.authentification-switch {
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+.authentification-card {
+    width: min(560px, 92vw);
+    border: 1px solid #CFCFCF;
+    border-radius: 24px;
+    background-color: #D9D9D9;
+    padding: 24px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.authentification-logo {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    align-self: center;
+}
+
+.cache-pascache {
+    position: absolute;
+    left: -99999px;
+}
+
+.authentification-tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.authentification-tabs label {
+    border: 1px solid #B4B4B4;
+    background-color: #B4B4B4;
+    color: #000;
+    border-radius: 22px;
+    padding: 10px 24px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color .15s ease-in-out;
+}
+
+.authentification-tabs label:hover {
+    background-color: #9A9A9A;
+}
+
+#tab-login:checked ~ .authentification-tabs label[for="tab-login"],
+#tab-signup:checked ~ .authentification-tabs label[for="tab-signup"] {
+    background-color: #9A9A9A;
+}
+
+.authentification-panels {
+    position: relative;
+    display: grid;
+}
+
+.authentification-panel {
+    display: flex;
+    grid-area: 1 / 1;
+    flex-direction: column;
+    gap: 16px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s;
+    will-change: opacity, transform;
+}
+
+#tab-login:checked ~ .authentification-panels .panel-login,
+#tab-signup:checked ~ .authentification-panels .panel-signup {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition: opacity .25s ease, transform .25s ease, visibility 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .authentification-panel {
+        transition: none;
+        transform: none;
+    }
+}
+
+
+.authentification-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.authentification-form label {
+    font-size: 18px;
+}
+
+.authentification-input {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid #D0D0D0;
+    padding: 0 12px;
+    background: #fff;
+    color: #000;
+    max-width: 95%;
+}
+
+#mdpOubli {
+    text-align: right;
+    font-size: 0.8em;
+}
+
+#mdpOubli a {
+    color: #000;
+    text-decoration: none;
+}
+
+#mdpOubli a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    margin-top: 16px;
+    border: 0px solid;
+    font-size: 18px;
+    background-color: #B4B4B4;
+    color: #000000;
+    border-radius: 24px;
+    padding: 10px 24px;
+    width: 100%;
+    max-width: 500px;
+    height: 40px;
+    align-self: center;
+    cursor: pointer;
+}
+
+hr{
+    border: 1px solid gray;
+    width: 100%;
+    margin: 0px 0px 10px 0px;
+}
+
+<<<<<<< HEAD
+=======
+#btMute {
+    position: fixed;
+    top: 5px;
+    left: 5px;
+}
+
+>>>>>>> gameplay

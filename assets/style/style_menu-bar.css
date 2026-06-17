@@ -1,0 +1,71 @@
+
+*{
+    box-sizing:border-box;
+}
+
+header{
+    grid-column: span 2;
+}
+
+.bar img {
+    width: 30px;
+    height: 30px;
+}
+
+.bar{
+    width:fit-content;
+    display:flex;
+    flex-wrap: wrap;
+    align-items:center;
+    gap:45px;
+    padding:10px;
+    border-radius:28px;
+    background: rgba(0,0,0,.11);
+    margin: auto;
+}
+
+.pill{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:10px 18px;
+    border-radius:999px;
+    box-shadow: 0 1px 0 rgba(255,255,255,.6) inset, 0 2px 6px rgba(0,0,0,.08);
+    min-height:56px;
+    white-space:nowrap;
+    background: rgba(255,255,255,.85);
+}
+.pill.is-icon{
+    padding:10px 16px;
+    min-width:64px;
+    justify-content:center;
+    gap:10px;
+}
+
+.material-symbols-rounded{
+    font-family:"Material Symbols Rounded";
+    font-weight:600;
+    font-style:normal;
+    font-size:28px;
+    line-height:1;
+    display:inline-flex;
+    font-variation-settings:'FILL' 0,'wght' 600,'GRAD' 0,'opsz' 32;
+}
+
+.label{
+    font-weight:700;
+    letter-spacing:.2px;
+    font-size: clamp(16px, 2.2vw, 26px);
+}
+.muted{
+    opacity:.8;
+    font-weight:700;
+    font-size: clamp(16px, 2vw, 24px);
+    letter-spacing:.6px;
+}
+
+
+.as-button{
+    cursor:pointer;
+    outline:none;
+}

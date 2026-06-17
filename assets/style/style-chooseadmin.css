@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+* {
+    font-family: "Jersey 25", sans-serif;
+    font-size: 1em;
+}
+
+#login:checked~#login-section,
+#signup:checked~#signup-section,
+#forgot:checked~#forgot-section,
+#admin:checked~#admin-section {
+    display: flex;
+}
+
+#login~section,
+#signup~section,
+#forgot~section,
+#admin~section {
+    display: none;
+}
+
+#login,
+#signup,
+#forgot,
+#admin {
+    display: none;
+}
+
+#login:checked~div>label[for="login"],
+#signup:checked~div>label[for="signup"] {
+    background-color: #9A9A9A;
+}
+
+#panel {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    max-width: 500px;
+    border: 1px solid #b4b4b4;
+    background-color: #d8d8d8;
+    border-radius: 20px;
+    padding: 1em 2em 2em 2em;
+}
+
+div {
+    margin: 20px auto 10px auto;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    text-align: left;
+}
+
+label[for="forgot"] {
+    align-self: end;
+    margin-top: 0px;
+    width: fit-content;
+}
+
+label[for="forgot"]:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+input {
+    height: 30px;
+    border-radius: 10px;
+}
+
+.button {
+    margin: 20px 1% auto 1%;
+    border: 0px solid;
+    background-color: #d0d0d0;
+    border-radius: 24px;
+    padding: 1% 2%;
+    cursor: pointer;
+    font-size: 1.4em;
+}
+
+.button:hover {
+    background-color: #9A9A9A;
+    cursor: pointer;
+}
+
+img {
+    width: 60%;
+    height: 60%;
+    margin: auto;
+}
+
+p {
+    margin-top: 1%;
+    text-align: center;
+}
+
+html,
+body {
+    height: 100%;
+    align-content: center;
+    background-image: url(../images/Sol.png);
+    background-repeat: repeat;
+}
+
+<<<<<<< HEAD
+html {
+=======
+#btMute {
+    position: fixed;
+    top: 5px;
+    left: 5px;
+>>>>>>> gameplay
+}

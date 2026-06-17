@@ -1,0 +1,33 @@
+.page-title {
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #666;
+    margin: 0 0 20px 0;
+}
+
+.feedback-success {
+    background: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    color: #2e7d32;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.back-to-login {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.back-to-login a {
+    color: #2a72e5;
+    text-decoration: none;
+}
+
+.back-to-login a:hover {
+    text-decoration: underline;
+}

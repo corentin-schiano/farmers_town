@@ -1,0 +1,21 @@
+stages:
+  - build
+  - deploy
+
+build:
+  stage: build
+  tags:
+    - local
+  script:
+    - docker build -t farmerstown_app:latest .
+
+deploy:
+  stage: deploy
+  tags:
+    - local
+  script:
+    - docker compose down || true
+    - docker rm -f farmerstown_db || true
+    - docker rm -f farmerstown_phpmyadmin || true
+    - docker rm -f farmerstown_app || true
+    - docker compose up -d --build --remove-orphans

@@ -1,0 +1,1134 @@
+ @import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+ * {
+     font-family: "Jersey 25", sans-serif;
+     font-size: 1em;
+ }
+
+ section {
+     margin: auto;
+     border: 1px solid lightgray;
+     background-color: lightgray;
+     border-radius: 20px;
+     display: flex;
+     flex-direction: column;
+     max-width: 500px;
+     flex-grow: 1;
+     z-index: 10;
+ }
+
+ .button {
+     border: 3px solid darkblue;
+     background-color: white;
+     text-decoration: none;
+     width: fit-content;
+     border-radius: 20px;
+     padding: 2%;
+     color: black;
+     margin: 1%;
+ }
+
+ .button:hover {
+     cursor: pointer;
+     background-color: gray;
+ }
+
+ .close-btn {
+     background: darkgray;
+     border: none;
+     color: black;
+     font-size: 24px;
+     width: 35px;
+     height: 35px;
+     border-radius: 50%;
+     cursor: pointer;
+ }
+
+ .close-btn:hover {
+     background: rgba(255, 255, 255, 0.3);
+ }
+
+ a.button {
+     align-self: center;
+ }
+
+ .important {
+     background-color: red;
+ }
+
+ .warning {
+     color: red;
+ }
+
+ h1 {
+     font-size: xx-large;
+     margin: 0;
+ }
+
+ .confirm {
+     max-width: 100%;
+     text-align: center;
+     color: green;
+ }
+
+ .error {
+     width: 75%;
+     max-width: 100%;
+     font-size: x-small;
+     color: red;
+ }
+
+ /*CSS pour les stocks*/
+ #stock-section {
+     padding: 1%;
+ }
+
+ #stock-section div p {
+     margin: 2px 0;
+ }
+
+ #stock-section img {
+     width: 20px;
+     height: 20px;
+     vertical-align: middle;
+ }
+
+ #btUpSilo {
+     margin-top: 10px;
+     min-width: 120px;
+     margin: 5% 0 0 0;
+ }
+
+ #stock-section #products {
+     display: flex;
+     flex-direction: column;
+     max-height: 225px;
+     flex-wrap: wrap;
+     column-gap: 30px;
+ }
+
+ /*FIN du CSS pour les stocks*/
+
+ /*CSS pour la liste d'amis*/
+ #ami-section {
+     display: flex;
+     flex-direction: column;
+     max-width: 700px;
+     padding: 1%;
+ }
+
+ #ami-section>div:first-child {
+     display: grid;
+     grid-template-columns: 5% 90% 5%;
+     text-align: center;
+     margin-bottom: 1%;
+ }
+
+ #ami-section.friendMode div#searching {
+     display: none;
+ }
+
+ #ami-section.searchMode div#friends {
+     display: none;
+ }
+
+ #ami-section button.change {
+     grid-column: 2/3;
+     justify-self: end;
+     padding: 5px;
+ }
+
+ #ami-section #containerAll {
+     display: flex;
+     column-gap: 50px;
+ }
+
+ div#friends {
+     overflow: auto;
+     max-height: 300px;
+ }
+
+ div#containerAll>div:first-child {
+     width: 100%;
+ }
+
+ #searchBt {
+     display: inline;
+     padding: 5px;
+ }
+
+ #ami-section #searchbar {
+     padding: 2px;
+     border-radius: 5px;
+ }
+
+ #searching .demande.empty {
+     grid-template-columns: auto;
+ }
+
+ .demande p {
+     margin: 0;
+ }
+
+ #ami-section p.online {
+     border: 3px solid lightgray;
+     border-radius: 100%;
+     background-color: red;
+     width: 15px;
+     height: 15px;
+     justify-self: center;
+ }
+
+ #ami-section p.online.connect {
+     background-color: green;
+ }
+
+ .friend {
+     display: grid;
+     grid-template-columns: 5% 20% 23% 23% 23% 8%;
+     border: 1px solid white;
+     border-radius: 20px;
+     background-color: #C5B7A0;
+     text-align: center;
+     padding: 5px;
+     margin: 5px 1%;
+     align-items: center;
+ }
+
+ .demande {
+     display: grid;
+     grid-template-columns: 50% 50%;
+     border: 1px solid white;
+     border-radius: 20px;
+     background-color: #C5B7A0;
+     text-align: center;
+     padding: 5px;
+     margin: 5px 1%;
+     align-items: center;
+ }
+
+ #ami-section .actions {
+     display: flex;
+     justify-content: space-evenly;
+ }
+
+ #ami-section .accept {
+     background-color: green;
+ }
+
+ #ami-section .deny {
+     background-color: red;
+ }
+
+ #noFriend {
+     display: flex;
+     justify-content: center;
+     border: 1px solid white;
+     border-radius: 20px;
+     background-color: #C5B7A0;
+     text-align: center;
+     padding: 5px;
+     margin: 5px 1%;
+     align-items: center;
+ }
+
+ .friend>a {
+     display: inline;
+     height: 30px;
+     color: black;
+ }
+
+ .friend>* {
+     background-color: lightgray;
+     border-radius: 20px;
+     margin: 0;
+     padding: 1%;
+     width: 70%;
+ }
+
+ .friend>:last-child,
+ .friend>:first-child {
+     background-color: inherit;
+ }
+
+ #ami-section img {
+     max-width: 20px;
+     max-height: 20px;
+     width: 100%;
+     height: 100%;
+     margin-right: 10px;
+     vertical-align: middle;
+ }
+
+ #ami-section #popUp {
+     display: none;
+     position: fixed;
+     background-color: rgba(128, 128, 128, 0.85);
+     border-radius: 20px;
+     max-width: 115px;
+     width: 100%;
+     padding: 1%;
+ }
+
+ #ami-section #popUp>form {
+     display: flex;
+     flex-direction: column;
+     text-align: left;
+ }
+
+ /*FIN du CSS de la liste d'amis*/
+
+
+ /*CSS pour le profil*/
+ #profil-section {
+     padding: 2%;
+     max-width: 400px;
+ }
+
+ #profil-section #infos {
+     background-color: #C5B7A0;
+     border-radius: 20px;
+     border: 1px solid white;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     grid-template-rows: repeat(5, 1fr);
+     text-align: center;
+     margin: 10px 0;
+     padding: 0 3%;
+ }
+
+ #profil-section #infos>* {
+     padding: 0 1%;
+ }
+
+ #profil-section #infos>:first-child,
+ #profil-section #infos>:last-child {
+     grid-column: span 2;
+ }
+
+ #profil-section>div:first-child {
+     display: grid;
+     grid-template-columns: 5% 90% 5%;
+     text-align: center;
+ }
+
+ #profil-section>div:last-child {
+     display: flex;
+     flex-direction: row;
+     text-align: center;
+ }
+
+ #profil-section img {
+     max-width: 30px;
+     max-height: 30px;
+     width: 100%;
+     height: 100%;
+     margin-right: 10px;
+     vertical-align: middle;
+ }
+
+ /*FIN du CSS pour le profil*/
+
+
+ /*CSS pour le classement*/
+ #ranking-section {
+     max-width: 900px;
+     max-height: 600px;
+ }
+
+ #ranking {
+     overflow: auto;
+     text-align: center;
+     padding: 2%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     overflow-x: hidden;
+ }
+
+ #ranking-section img {
+     max-width: 20px;
+     max-height: 20px;
+     width: 100%;
+     height: 100%;
+     margin-right: 10px;
+     vertical-align: middle;
+ }
+
+ #ranking-section>div:first-child {
+     display: grid;
+     grid-template-columns: 5% 30% 40% 25%;
+     padding: 1%;
+ }
+
+ #ranking>div {
+     border: 1px solid white;
+     border-radius: 20px;
+     background-color: #C5B7A0;
+     display: grid;
+     grid-template-columns: 4% 24% 24% 24% 24%;
+     text-align: center;
+     padding: 5px;
+     margin: 5px 1%;
+     width: 90%;
+ }
+
+ #ranking>div#self {
+     background-color: #95BAFC;
+ }
+
+ #ranking .first {
+     width: 100%;
+     background-color: #FFD700;
+ }
+
+ #ranking .second {
+     width: 95%;
+     background-color: #C0C0C0;
+ }
+
+ #ranking .third {
+     background-color: #CD7F32;
+ }
+
+ #ranking .separateurClassement {
+     border: none;
+     width: 30%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     white-space: nowrap;
+ }
+
+ #ranking .decorated {
+     background-color: lightgray;
+ }
+
+ #ranking-section #popUp {
+     display: none;
+     position: fixed;
+     background-color: rgba(128, 128, 128, 0.85);
+     border-radius: 20px;
+     max-width: 110px;
+     width: 100%;
+     padding: 1%;
+ }
+
+ #ranking-section #popUp .button {
+     margin: 2px 0;
+     align-self: auto;
+     padding: 5%;
+ }
+
+ #ranking p {
+     margin: 0;
+     width: 70%;
+     padding: 1%;
+     border-radius: 20px;
+ }
+
+ #ranking-section .close-btn {
+     justify-self: end;
+ }
+
+ #ranking button {
+     background-color: #C5B7A0;
+     padding: 1%;
+     border-radius: 20px;
+     width: 200px;
+ }
+
+ #pseudo-search {
+     text-align: center;
+     padding: 1%;
+     height: 40px;
+     height: fit-content;
+     border-bottom: 1px, solid;
+ }
+
+ #pseudo-search>:last-child {
+     height: 39px;
+     vertical-align: bottom;
+ }
+
+ #pseudo-search>.button {
+     padding: 1%;
+     margin: 2px;
+ }
+
+ #pseudo-search>input {
+     padding: 2px;
+     border-radius: 5px;
+ }
+
+ /*FIN du CSS du classement
+
+
+/*CSS pour le menu*/
+ #menu {
+     max-width: 400px;
+     padding: 5px;
+     width: fit-content;
+ }
+
+ #menu * {
+     font-size: 1.5rem;
+ }
+
+ #menu h1 {
+     font-size: 2.5rem;
+ }
+
+ #menu img {
+     max-width: 60px;
+     max-height: 60px;
+ }
+
+ #menu div {
+     display: grid;
+     grid-template-columns: 20% auto 10%;
+     align-items: center;
+ }
+
+ #menu .button {
+     margin: 2%;
+     min-width: 40%;
+     text-align: center;
+     align-self: center;
+ }
+
+ #menu .button:last-child {
+     margin-top: 10%;
+ }
+
+ #menu .notified {
+     border-color: red;
+ }
+
+ /*FIN du CSS de menu*/
+
+
+ /*CSS pour le compte*/
+
+ #compte-section>div {
+     display: grid;
+     grid-template-columns: auto auto;
+     grid-template-rows: auto auto auto;
+     text-align: center;
+     align-items: center;
+     justify-items: center;
+     margin: 2%;
+ }
+
+ #compte-section>div:first-child {
+     grid-template-columns: 5% 90% 5%;
+ }
+
+ #compte-section #PopUp {
+     position: fixed;
+     left: 40%;
+ }
+
+ #compte-section #PopUp p {
+     margin: 0;
+     width: 100%;
+ }
+
+ #compte-section #overlay {
+     display: none;
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100vw;
+     height: 100vh;
+     background: rgba(0, 0, 0, 0.5);
+     margin: 0;
+ }
+
+ #compte-section #overlay.active {
+     display: block;
+ }
+
+ #compte-section #PopUp>.form {
+     display: block;
+     background-color: #C5B7A0;
+     border: 3px solid black;
+     padding: 5%;
+     border-radius: 20px;
+ }
+
+ #compte-section #PopUp>.form button {
+     margin-top: 5px;
+ }
+
+ #compte-section>div:last-child {
+     display: flex;
+ }
+
+ #compte-section img,
+ #compte-section span {
+     max-width: 20px;
+     max-height: 20px;
+     width: 100%;
+     height: 100%;
+     margin-right: 10px;
+     vertical-align: middle;
+ }
+
+ #compte-section p {
+     margin: 1%;
+     padding: 2%;
+     border: 1px solid #C5B7A0;
+     background-color: #C5B7A0;
+     border-radius: 20px;
+     width: 75%;
+ }
+
+ #compte-section #pw {
+     grid-column: span 2;
+ }
+
+ #compte-section input {
+     border-radius: 10px;
+ }
+
+ #compte-section span#confirmChange {
+     max-width: none;
+     width: 100%;
+     text-align: center;
+ }
+
+ /*FIN du CSS de compte*/
+
+ /*Début css de message*/
+
+ #message-section {
+     margin-right: 0;
+     display: flex;
+     flex-direction: row;
+     height: 90%;
+     margin-bottom: 1%;
+     max-width: 55%;
+ }
+
+ #message-section #div-message {
+     width: 70%;
+     overflow-y: auto;
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+ }
+
+ #message-section #div-message #en-tête-message {
+     margin-top: 1vw;
+     background-color: lightgrey;
+     border-top-left-radius: 20px;
+     height: 6%;
+     position: sticky;
+     margin-top: 0;
+     top: 0px;
+     font-size: xx-large;
+     min-height: 6%;
+     padding-left: 4%;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-end;
+     border-bottom: solid 2px black;
+ }
+
+ #message-section #div-message #message {
+     flex: 1;
+     overflow-y: auto;
+ }
+
+ #message-section #div-message .messageFromUser {
+     width: fit-content;
+     max-width: 40%;
+     background-color: rgb(75, 112, 194);
+     border-radius: 10px;
+     margin: 1%;
+     margin-left: auto;
+     padding: 1%;
+     color: whitesmoke;
+     font-size: large;
+     overflow-wrap: break-word;
+ }
+
+ #message-section #div-message .messageToUser {
+     width: fit-content;
+     max-width: 40%;
+     background-color: rgb(97, 102, 114);
+     border-radius: 10px;
+     margin: 1%;
+     padding: 1%;
+     color: whitesmoke;
+     font-size: large;
+     overflow-wrap: break-word;
+ }
+
+ #message-section #div-message #noMessage,
+ #message-section #div-message #noConv {
+     background-color: grey;
+     color: white;
+     align-self: auto;
+     height: fit-content;
+     min-width: 90%;
+     max-width: 90%;
+     border-radius: 30px;
+     text-align: center;
+     margin-left: auto;
+     margin-right: auto;
+     padding: 1%;
+     font-size: x-large;
+ }
+
+ #message-section #div-message #sendPart {
+     display: flex;
+     flex-direction: row;
+     margin-bottom: 3%;
+     height: 9%;
+     border-top: 1px solid;
+ }
+
+ #message-section #div-message #sendPart #tfSendMessage {
+     resize: none;
+     margin-left: 5%;
+     margin-right: 5%;
+     height: 3vw;
+     width: 70%;
+     align-self: center;
+     border-radius: 10px;
+     position: sticky;
+     bottom: 0;
+     padding-left: 5px;
+ }
+
+ #message-section #div-message #sendPart img {
+     height: 3vw;
+     width: 100%;
+     margin-top: -20%;
+ }
+
+ #message-section #liste-amis {
+     background-color: grey;
+     width: 30%;
+     overflow-y: auto;
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ #message-section #liste-amis .amis {
+     font-size: x-large;
+     background-color: beige;
+     border-radius: 30px;
+     min-height: fit-content;
+     margin: 2%;
+     width: 80%;
+     display: flex;
+     justify-content: left;
+     align-items: center;
+     padding-left: 5%;
+ }
+
+ #message-section #liste-amis #selected {
+     outline: blue solid 3px;
+ }
+
+ #message-section #liste-amis .notifier {
+     outline: rgb(241, 58, 88) solid 3px;
+ }
+
+ #message-section .close-btn {
+     align-self: end;
+     margin: 5px;
+ }
+
+ #message-section .amis>p.online {
+     border: 3px solid lightgray;
+     border-radius: 100%;
+     background-color: red;
+     width: 15px;
+     height: 15px;
+     justify-self: center;
+     margin: 0;
+ }
+
+ #message-section .amis>p.online.connect {
+     background-color: green;
+ }
+
+ /*Fin du CSS de messages*/
+
+ /*Debut CSS de saison*/
+ .saison-popup {
+     position: fixed;
+     top: 25%;
+     left: 50%;
+     background: rgb(56, 92, 51);
+     border-radius: 20px;
+     padding: 25px;
+     min-width: 350px;
+     max-width: 450px;
+     z-index: 10000;
+     color: white;
+ }
+
+ .saison-header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 20px;
+     border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+     padding-bottom: 15px;
+ }
+
+ .saison-header h2 {
+     margin: 0;
+     font-size: 24px;
+     font-weight: bold;
+ }
+
+ .saison-popup .close-btn {
+     background: rgba(255, 255, 255, 0.2);
+     border: none;
+     color: white;
+     font-size: 24px;
+     width: 35px;
+     height: 35px;
+     border-radius: 50%;
+     cursor: pointer;
+     transition: background 0.3s;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ .saison-content {
+     text-align: center;
+ }
+
+ .saison-icon-large {
+     width: 120px;
+     height: 120px;
+     margin: 20px auto;
+     filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+     animation: float 3s ease-in-out infinite;
+ }
+
+ .saison-content h3 {
+     font-size: 28px;
+     margin: 15px 0;
+     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+ }
+
+ .temps-restant {
+     background: rgba(255, 255, 255, 0.1);
+     border-radius: 15px;
+     padding: 20px;
+     margin: 20px 0;
+ }
+
+ .temps-restant p {
+     margin: 0 0 15px 0;
+     font-size: 16px;
+     opacity: 0.9;
+ }
+
+ .countdown {
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+     font-size: 32px;
+     font-weight: bold;
+     align-items: center;
+ }
+
+ .countdown-value {
+     background: rgba(255, 255, 255, 0.2);
+     padding: 10px 15px;
+     border-radius: 10px;
+     min-width: 60px;
+     display: inline-block;
+ }
+
+ /*FIN du CSS de saison*/
+
+ /*Début CSS de upgradeField*/
+ #upgradeField {
+     width: fit-content;
+     min-width: 250px;
+     min-height: 92px;
+     padding-left: 15px;
+     padding-right: 15px;
+ }
+
+ #upgradeField #Boutton {
+     width: 100%;
+     margin-top: 5px;
+     margin-bottom: 5px;
+ }
+
+ #upgradeField p {
+     margin-top: 10px;
+     margin-bottom: 5px;
+ }
+
+ #upgradeField #employé {
+     margin-top: 5px;
+     margin-bottom: 5px;
+ }
+
+ /*FIN du CSS de upgradeField*/
+
+ /* CSS interface vente */
+
+ /* séparer la notif du solde de celles basiques pour éviter la superposition */
+ .notifHandler .notifSolde {
+     margin-left: 5vw;
+ }
+
+ /* A GÉRER NOMBRE D'ITEM PAR LIGNE SELON LA LONGUEUR DE LA FENÊTRE */
+
+ #ventes {
+     max-width: 1200px;
+     display: grid;
+     grid-template-columns: 2fr 1fr;
+ }
+
+ #ventes h1 {
+     grid-area: 1/1/1/3;
+ }
+
+ .notifHandler {
+     grid-area: 2/2/3/3;
+ }
+
+ #liste-ventes {
+     margin: 0 20px 20px 20px;
+     min-height: 44vh;
+     max-height: 66vh;
+
+     grid-area: 3/2/4/3;
+
+     overflow-y: scroll;
+     display: flex;
+     flex-direction: column;
+ }
+
+ #liste-prix {
+     grid-area: 3/1/4/2;
+ }
+
+ .item-vente {
+     display: grid;
+     grid-gap: 0 10px;
+     grid-template-columns: 1.5fr repeat(3, 1fr);
+     margin: 0 10px;
+ }
+
+ .item-vente p {
+     text-align: left;
+     margin: 6px 0;
+ }
+
+ .item-vente .stock-vente {
+     margin: 6px 10px;
+     grid-column: 1/2;
+ }
+
+ /* FIN CSS INTERFACE VENTE*/
+
+ /* Début css interface quete*/
+
+ #sectionQuete {
+     max-width: 40%;
+     width: 40%;
+     height: 65%;
+     overflow-y: auto;
+     margin-top: 10%;
+     padding-bottom: 5%;
+ }
+
+ #sectionQuete #head {
+     font-size: xx-large;
+     text-align: center;
+ }
+
+ #sectionQuete .en-tete_palier {
+     background-color: rgb(181, 164, 170);
+     border-top-left-radius: 13px;
+     border-top-right-radius: 13px;
+     border-bottom-left-radius: 13px;
+     border-bottom-right-radius: 13px;
+     width: 90%;
+     margin: auto;
+     padding-bottom: 10px;
+ }
+
+ #sectionQuete .en-tete_palier p#tete {
+     background-color: grey;
+     border-radius: 50px;
+     height: fit-content;
+     font-size: xx-large;
+     text-align: center;
+ }
+
+ #sectionQuete .palier1 {
+     font-size: x-large;
+     background-color: rgb(164, 211, 36);
+     width: 95%;
+     margin: auto;
+     height: fit-content;
+     border-radius: 50px;
+     margin-bottom: 10px;
+     padding-left: 20px;
+     display: flex;
+ }
+
+ #sectionQuete .palier0 {
+     font-size: x-large;
+     background-color: lightblue;
+     width: 95%;
+     margin: auto;
+     height: fit-content;
+     border-radius: 50px;
+     margin-bottom: 10px;
+     padding-left: 20px;
+     display: flex;
+ }
+
+ #sectionQuete #right {
+     width: 160px;
+     margin-left: auto;
+     padding-right: 70px;
+ }
+
+ #sectionQuete #left {
+     width: fit-content;
+ }
+
+ /* Fin css interface quete*/
+
+ /* Début css interface event*/
+
+ #sectionEvent {
+     max-width: 500px;
+     min-width: 500px;
+ }
+
+ #sectionEvent p {
+     margin-left: 30px;
+     margin-bottom: 5px;
+ }
+
+ #sectionEvent p:first-of-type {
+     font-size: x-large;
+     color: red;
+ }
+
+ #sectionEvent p:last-of-type {
+     font-size: large;
+     margin-bottom: 20px;
+ }
+
+ /* Fin css interface event*/
+
+ /* Début css du tutoriel */
+
+ #tuto-section {
+     border: none;
+ }
+
+ #tuto-section #tutoDiv {
+     display: flex;
+     position: absolute;
+     left: 0;
+     bottom: 5%;
+     width: 100%;
+     align-items: end;
+ }
+
+ #tuto-section #MPoulet {
+     width: 100%;
+     height: 100%;
+ }
+
+ #tuto-section #head {
+     display: flex;
+     justify-content: space-between;
+ }
+
+ #tuto-section .messageTuto {
+     color: white;
+     width: 100%;
+     background-color: rgba(72, 61, 139, 0.95);
+     border-radius: 20px;
+     height: 50%;
+     text-align: initial;
+     padding: 2%;
+     font-size: x-large;
+     margin-right: 5%;
+ }
+
+ #tuto-section .messageTuto p:first-child {
+     font-size: xx-large;
+ }
+
+ #tuto-section .messageTuto p {
+     margin-top: 0;
+ }
+
+ #tuto-section #skip {
+     margin: 0;
+     text-align: end;
+     font-size: large;
+ }
+
+ /* FIN css du tutoriel */
+
+ /* Début css levelUp interface */
+
+ #level-section {
+     padding: 2% 0;
+ }
+
+ #level-section div#newitems {
+     background-color: #C5B7A0;
+     border: 1px solid white;
+     margin: 5%;
+     border-radius: 20px;
+ }
+
+ #level-section .new {
+     vertical-align: middle;
+ }
+
+ #level-section #quit {
+     align-self: center;
+ }
+
+ /* FIN css levelUp interface */
+
+ /* Début css options */
+
+ #option-section {
+    padding: 1%;
+ }
+
+ #option-section>div:first-child {
+    display: grid;
+    grid-template-columns: 5% 90% 5%;
+    text-align: center;
+ }
+
+ #option-section #sound {
+    display: flex;
+    justify-content: center;
+ }
+
+ #option-section img {
+    width: 10%;
+    margin-right: 5%;
+ }

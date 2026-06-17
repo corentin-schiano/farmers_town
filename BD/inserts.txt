@@ -1,0 +1,29 @@
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (1,'blé','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (2,'maïs','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (3,'riz','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (4,'patate','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (5,'oignon','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (6,'carotte','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (7,'salade','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (8,'tomate','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (9,'bettrave','00:01:00',1,3,0,1);
+
+INSERT INTO `culture`(`cultureid`, `culturename`, `culturecultivetime`, `culturemin`, `culturemax`, `culturesaison`, `cultureprix`) 
+VALUES (10,'tournesol','00:01:00',1,3,0,1);
